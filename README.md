@@ -10,9 +10,9 @@ I’m interested in AI applications and industrial machine learning. My projects
 
 **One fault code, two cameras, conflicting manuals.** Ask about `E17` on the VX-7 and the highest-ranked passage points to an obsolete threshold. Switch the model or leave it out to see how the citation changes.
 
-[**Try the demo**](https://senhong-wang.github.io/manualtrace/) · [Explore the cases](https://senhong-wang.github.io/manualtrace/#evaluation) · [Read the MCP tool](https://github.com/Senhong-Wang/manualtrace/blob/main/server.js)
+[**Try the demo**](https://senhong-wang.github.io/manualtrace/) · [Explore the cases](https://senhong-wang.github.io/manualtrace/#evaluation) · [Check citations with Python and MCP](https://github.com/Senhong-Wang/manualtrace/blob/main/examples/README.md)
 
-In 36 synthetic regression cases, the tool cited the correct section for **22 of 24** answerable questions and withheld a passage for **all 12** unsupported ones. [Two missed paraphrases](https://github.com/Senhong-Wang/manualtrace/blob/main/eval/README.md#failure-analysis) show where the glossary falls short.
+In 36 synthetic regression cases, the retrieval engine behind the [MCP tool](https://github.com/Senhong-Wang/manualtrace/blob/main/server.js) cited the correct section for **22 of 24** answerable questions and withheld a passage for **all 12** unsupported ones. [Two missed paraphrases](https://github.com/Senhong-Wang/manualtrace/blob/main/eval/README.md#failure-analysis) show where the glossary falls short.
 
 ## Selected academic work
 
