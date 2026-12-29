@@ -18,7 +18,9 @@ In 36 synthetic regression cases, the retrieval engine behind the [MCP tool](htt
 
 **216 defective parts, 192 inspections. Why would a perfect ranking still miss 44?** This Python and SQL simulation gives each shift eight inspection slots. Twenty slots on quieter shifts cannot move to busier ones.
 
-On 4,852 simulated parts, ranking by force relative to each press’s historical mean caught **99 defects**, compared with **76** using raw force. Both rules used the same 192 inspections.
+On 4,852 simulated parts, ranking by force relative to each press’s historical mean caught **99 defects** in 192 inspections. Ranking by raw force caught **76** with the same budget.
+
+Would a trained model help? In [32 more simulations](https://github.com/Senhong-Wang/shiftcheck/blob/main/ml/README.md), logistic regression found two fewer defects overall than the rule that adjusts for each press. Each method used 6,144 inspections. Only the model needed historical defect labels.
 
 [**See the shift breakdown**](https://github.com/Senhong-Wang/shiftcheck/blob/main/results/capacity.svg) · [Read the SQL](https://github.com/Senhong-Wang/shiftcheck/blob/main/rank.sql) · [Compare inspection budgets](https://github.com/Senhong-Wang/shiftcheck/blob/main/results/budgets.csv)
 
