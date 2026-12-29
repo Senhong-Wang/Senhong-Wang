@@ -14,6 +14,14 @@ I’m interested in AI applications and industrial machine learning. My projects
 
 In 36 synthetic regression cases, the retrieval engine behind the [MCP tool](https://github.com/Senhong-Wang/manualtrace/blob/main/server.js) cited the correct section for **22 of 24** answerable questions and withheld a passage for **all 12** unsupported ones. [Two missed paraphrases](https://github.com/Senhong-Wang/manualtrace/blob/main/eval/README.md#failure-analysis) show where the glossary falls short.
 
+## [ShiftCheck](https://github.com/Senhong-Wang/shiftcheck) · Industrial inspection planning
+
+**216 defective parts, 192 inspections. Why would a perfect ranking still miss 44?** This Python and SQL simulation gives each shift eight inspection slots. Twenty slots on quieter shifts cannot move to busier ones.
+
+On 4,852 simulated parts, ranking by force relative to each press’s historical mean caught **99 defects**, compared with **76** using raw force. Both rules used the same 192 inspections.
+
+[**See the shift breakdown**](https://github.com/Senhong-Wang/shiftcheck/blob/main/results/capacity.svg) · [Read the SQL](https://github.com/Senhong-Wang/shiftcheck/blob/main/rank.sql) · [Compare inspection budgets](https://github.com/Senhong-Wang/shiftcheck/blob/main/results/budgets.csv)
+
 ## Selected academic work
 
 **AI-powered merchant onboarding assistant** · University–industry team project, private source<br>
