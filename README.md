@@ -8,11 +8,11 @@ I’m interested in AI applications and industrial machine learning. My projects
 
 <a href="https://senhong-wang.github.io/manualtrace/"><img align="right" width="25%" src="https://raw.githubusercontent.com/Senhong-Wang/manualtrace/main/docs/camera.svg" alt="Illustration of the fictional VX inspection camera"></a>
 
-**One fault code, two cameras, conflicting manuals.** Ask about `E17` on the VX-7 and the highest-ranked passage points to an obsolete threshold. Switch the model or leave it out to see how the citation changes.
+**One fault code, two cameras, conflicting manuals.** The top result for `E17` on the VX-7 gives an obsolete threshold of 12 ms. The current manual says 8 ms. Try asking [why the alarm appears](https://senhong-wang.github.io/manualtrace/#lookup/e17-cause) and [how long it lasts](https://senhong-wang.github.io/manualtrace/#lookup/e17-duration). The manual answers only the first question.
 
 [**Try the demo**](https://senhong-wang.github.io/manualtrace/) · [Explore the cases](https://senhong-wang.github.io/manualtrace/#evaluation) · [Check citations with Python and MCP](https://github.com/Senhong-Wang/manualtrace/blob/main/examples/README.md)
 
-In 36 synthetic regression cases, the retrieval engine behind the [MCP tool](https://github.com/Senhong-Wang/manualtrace/blob/main/server.js) cited the correct section for **22 of 24** answerable questions and withheld a passage for **all 12** unsupported ones. [Two missed paraphrases](https://github.com/Senhong-Wang/manualtrace/blob/main/eval/README.md#failure-analysis) show where the glossary falls short.
+In 36 synthetic regression cases, the [MCP tool](https://github.com/Senhong-Wang/manualtrace/blob/main/server.js) cited the correct section for **22 of 24** answerable questions and withheld a passage for **all 12** unsupported ones. A [three-language follow-up](https://github.com/Senhong-Wang/manualtrace/blob/main/eval/intent/README.md) traces four wrong citations to discarded question words and shows why valid paraphrases still go unanswered.
 
 ## [ShiftCheck](https://github.com/Senhong-Wang/shiftcheck) · Industrial inspection planning
 
