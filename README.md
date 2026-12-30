@@ -16,13 +16,15 @@ In 36 synthetic regression cases, the retrieval engine behind the [MCP tool](htt
 
 ## [ShiftCheck](https://github.com/Senhong-Wang/shiftcheck) · Industrial inspection planning
 
+<a href="https://senhong-wang.github.io/shiftcheck/"><img align="right" width="27%" src="https://raw.githubusercontent.com/Senhong-Wang/shiftcheck/main/docs/presses.svg" alt="Two presses on the simulated assembly line"></a>
+
 **216 defective parts, 192 inspections. Why would a perfect ranking still miss 44?** This Python and SQL simulation gives each shift eight inspection slots. Twenty slots on quieter shifts cannot move to busier ones.
 
-On 4,852 simulated parts, ranking by force relative to each press’s historical mean caught **99 defects** in 192 inspections. Ranking by raw force caught **76** with the same budget.
+[**Try the inspection planner**](https://senhong-wang.github.io/shiftcheck/) · [See the shift breakdown](https://github.com/Senhong-Wang/shiftcheck/blob/main/results/capacity.svg) · [Read the SQL](https://github.com/Senhong-Wang/shiftcheck/blob/main/rank.sql)
 
-Would a trained model help? In [32 more simulations](https://github.com/Senhong-Wang/shiftcheck/blob/main/ml/README.md), logistic regression found two fewer defects overall than the rule that adjusts for each press. Each method used 6,144 inspections. Only the model needed historical defect labels.
+On 4,852 simulated parts, adjusting for each press’s historical mean caught **99 defects**, compared with **76** using raw force. [Raising the limit to 12](https://senhong-wang.github.io/shiftcheck/?slots=12) caught 18 more defects at the cost of 96 extra checks.
 
-[**See the shift breakdown**](https://github.com/Senhong-Wang/shiftcheck/blob/main/results/capacity.svg) · [Read the SQL](https://github.com/Senhong-Wang/shiftcheck/blob/main/rank.sql) · [Compare inspection budgets](https://github.com/Senhong-Wang/shiftcheck/blob/main/results/budgets.csv)
+Would a trained model help? In [32 more simulations](https://github.com/Senhong-Wang/shiftcheck/blob/main/ml/README.md) at eight inspections per shift, logistic regression found two fewer defects overall than the adjusted rule. Each method used 6,144 inspections. Only the model needed historical defect labels.
 
 ## Selected academic work
 
